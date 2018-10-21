@@ -23,7 +23,7 @@ Welcome to the webtek wiki!
 ## Tips
 
 - [Live streaming setup free support](https://www.facebook.com/streaming.teknival)
-- You can use restream.io to publish the same session to multiple platforms for free
+- You can use [restream.io](https://restream.io) to publish the same session to multiple platforms for free
 - If you have low upload power use a still image instead of webcam to avoid buffering
 
 
