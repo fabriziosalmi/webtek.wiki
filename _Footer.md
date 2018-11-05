@@ -1,2 +1,2 @@
-[WebTeK on GitHub](https://github.com/fabriziosalmi/webtek)
-[WebTeK StReaMiNg TeKniVaL](https://webtek.live)
+- [WebTeK source code](https://github.com/fabriziosalmi/webtek)
+- [WebTeK StReaMiNg TeKniVaL](https://webtek.live)
